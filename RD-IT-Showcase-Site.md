@@ -1,5 +1,3 @@
-![Innovatoin](https://www.google.com/url?sa=i&url=https%3A%2F%2Fwww.oecd.org%2Finnovation%2F&psig=AOvVaw0nqhUJFzZwuh-kJF3eEheX&ust=1689779417238000&source=images&cd=vfe&opi=89978449&ved=0CBEQjRxqFwoTCIDMuYHFmIADFQAAAAAdAAAAABAF)
-
 Welcome to the new RD IT Showcase Site
 
 # PRINCE Showcase June 16th, 2023 - Officially announcing PRINCE Product Launch
